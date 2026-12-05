@@ -13,8 +13,8 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
+- [fix: address review follow-ups from the first-run stack](https://github.com/orka-agents/orka-bridge/pull/329)<br><sub>orka-agents/orka-bridge · 4 Dec 2026</sub>
 - [chore(cla): bypass the CLA for the orka-agents GitHub App](https://github.com/orka-agents/.github/pull/8)<br><sub>orka-agents/.github · 4 Dec 2026</sub>
-- [fix(setup): explain failed starts plainly and offer a fresh workspace only where it helps](https://github.com/orka-agents/orka-bridge/pull/317)<br><sub>orka-agents/orka-bridge · 4 Dec 2026</sub>
 - [feat(skills): add orka-guide skill](https://github.com/orka-agents/orka/pull/1094)<br><sub>orka-agents/orka · 3 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
