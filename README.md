@@ -13,9 +13,9 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [fix: address review follow-ups from the first-run stack](https://github.com/orka-agents/orka-bridge/pull/329)<br><sub>orka-agents/orka-bridge · 4 Dec 2026</sub>
+- [Bound the waits in the Apple channel revocation test](https://github.com/orka-agents/orka-bridge/pull/261)<br><sub>orka-agents/orka-bridge · 7 Dec 2026</sub>
+- [feat(monitor): start issue commands from maintainer comments](https://github.com/orka-agents/orka/pull/1380)<br><sub>orka-agents/orka · 7 Dec 2026</sub>
 - [chore(cla): bypass the CLA for the orka-agents GitHub App](https://github.com/orka-agents/.github/pull/8)<br><sub>orka-agents/.github · 4 Dec 2026</sub>
-- [feat(skills): add orka-guide skill](https://github.com/orka-agents/orka/pull/1094)<br><sub>orka-agents/orka · 3 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
