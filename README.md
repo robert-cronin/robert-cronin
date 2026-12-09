@@ -13,10 +13,9 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
+- [ci(e2e): cache image layers locally and overlap human-approval checks](https://github.com/orka-agents/orka/pull/1634)<br><sub>orka-agents/orka · 9 Dec 2026</sub>
+- [Advance the upgrade cancel epoch before the next click](https://github.com/orka-agents/orka-bridge/pull/271)<br><sub>orka-agents/orka-bridge · 8 Dec 2026</sub>
 - [test: allowlist minimatch CVE in scanner-reported nodejs fixed version](https://github.com/project-copacetic/copacetic/pull/1857)<br><sub>project-copacetic/copacetic · 8 Dec 2026</sub>
-- [feat(provider-proxy): authenticate the upstream with an Entra workload identity](https://github.com/orka-agents/orka/pull/1428)<br><sub>orka-agents/orka · 8 Dec 2026</sub>
-- [Bound the waits in the Apple channel revocation test](https://github.com/orka-agents/orka-bridge/pull/261)<br><sub>orka-agents/orka-bridge · 7 Dec 2026</sub>
-- [chore(cla): bypass the CLA for the orka-agents GitHub App](https://github.com/orka-agents/.github/pull/8)<br><sub>orka-agents/.github · 4 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
