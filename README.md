@@ -13,9 +13,8 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [ci(e2e): cache image layers locally and overlap human-approval checks](https://github.com/orka-agents/orka/pull/1634)<br><sub>orka-agents/orka · 9 Dec 2026</sub>
-- [Advance the upgrade cancel epoch before the next click](https://github.com/orka-agents/orka-bridge/pull/271)<br><sub>orka-agents/orka-bridge · 8 Dec 2026</sub>
-- [test: allowlist minimatch CVE in scanner-reported nodejs fixed version](https://github.com/project-copacetic/copacetic/pull/1857)<br><sub>project-copacetic/copacetic · 8 Dec 2026</sub>
+- [fix(monitor): handle remote storage errors and reconcile abandoned GitHub mutations](https://github.com/orka-agents/orka/pull/1474)<br><sub>orka-agents/orka · 10 Dec 2026</sub>
+- [fix(patch): make indexLookupError pointer-only so %w keeps errors.Is](https://github.com/project-copacetic/copacetic/pull/1865)<br><sub>project-copacetic/copacetic · 10 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
