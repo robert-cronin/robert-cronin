@@ -13,7 +13,7 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [fix(worker): send controller requests without environment proxies](https://github.com/orka-agents/orka/pull/1748)<br><sub>orka-agents/orka · 11 Dec 2026</sub>
+- [fix(worker): keep code execution settings under operator control](https://github.com/orka-agents/orka/pull/1752)<br><sub>orka-agents/orka · 12 Dec 2026</sub>
 - [chore: bump go to 1.26.12 and golang.org/x/net to v0.64.0](https://github.com/project-copacetic/copacetic/pull/1869)<br><sub>project-copacetic/copacetic · 11 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
