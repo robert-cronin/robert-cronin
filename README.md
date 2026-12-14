@@ -13,8 +13,9 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [fix(monitor): start a new repair Session when the pull request head moves](https://github.com/orka-agents/orka/pull/1787)<br><sub>orka-agents/orka · 13 Dec 2026</sub>
-- [chore: bump go to 1.26.12 and golang.org/x/net to v0.64.0](https://github.com/project-copacetic/copacetic/pull/1869)<br><sub>project-copacetic/copacetic · 11 Dec 2026</sub>
+- [Default the PR shepherd to Claude Opus 5.5 at medium effort](https://github.com/orka-agents/orka-recipes/pull/2)<br><sub>orka-agents/orka-recipes · 14 Dec 2026</sub>
+- [perf(tools): let review agents wait for validation instead of polling](https://github.com/orka-agents/orka/pull/1809)<br><sub>orka-agents/orka · 14 Dec 2026</sub>
+- [chore: bump trivy to 0.77.0 and go to 1.27.5](https://github.com/project-copacetic/copacetic/pull/1866)<br><sub>project-copacetic/copacetic · 14 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
