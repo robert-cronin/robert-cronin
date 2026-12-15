@@ -13,8 +13,8 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
+- [build(ai-worker): drop Node and Python by moving to distroless static](https://github.com/orka-agents/orka/pull/1736)<br><sub>orka-agents/orka · 15 Dec 2026</sub>
 - [Default the PR shepherd to Claude Opus 5.5 at medium effort](https://github.com/orka-agents/orka-recipes/pull/2)<br><sub>orka-agents/orka-recipes · 14 Dec 2026</sub>
-- [perf(tools): let review agents wait for validation instead of polling](https://github.com/orka-agents/orka/pull/1809)<br><sub>orka-agents/orka · 14 Dec 2026</sub>
 - [chore: bump trivy to 0.77.0 and go to 1.27.5](https://github.com/project-copacetic/copacetic/pull/1866)<br><sub>project-copacetic/copacetic · 14 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
