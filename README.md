@@ -13,9 +13,9 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [build(ai-worker): drop Node and Python by moving to distroless static](https://github.com/orka-agents/orka/pull/1736)<br><sub>orka-agents/orka · 15 Dec 2026</sub>
-- [Default the PR shepherd to Claude Opus 5.5 at medium effort](https://github.com/orka-agents/orka-recipes/pull/2)<br><sub>orka-agents/orka-recipes · 14 Dec 2026</sub>
-- [chore: bump trivy to 0.77.0 and go to 1.27.5](https://github.com/project-copacetic/copacetic/pull/1866)<br><sub>project-copacetic/copacetic · 14 Dec 2026</sub>
+- [Use the MIT license and community files from Orka](https://github.com/orka-agents/orka-recipes/pull/4)<br><sub>orka-agents/orka-recipes · 16 Dec 2026</sub>
+- [Make native walks and test doubles follow the app's real timing](https://github.com/orka-agents/orka-bridge/pull/276)<br><sub>orka-agents/orka-bridge · 16 Dec 2026</sub>
+- [fix(monitor): exempt implementation attempts rejected before publication from the attempt budget](https://github.com/orka-agents/orka/pull/1857)<br><sub>orka-agents/orka · 16 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
