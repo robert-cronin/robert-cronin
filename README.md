@@ -13,10 +13,10 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
+- [feat(publisher): publish a leased two-parent merge of a PR base](https://github.com/orka-agents/orka/pull/1887)<br><sub>orka-agents/orka · 18 Dec 2026</sub>
+- [Close the recipe-side gaps in the run-as-yourself shepherd](https://github.com/orka-agents/orka-recipes/pull/5)<br><sub>orka-agents/orka-recipes · 18 Dec 2026</sub>
 - [chore: sync release-0.16 with main](https://github.com/project-copacetic/copacetic/pull/1887)<br><sub>project-copacetic/copacetic · 17 Dec 2026</sub>
-- [feat(api): add Task publication merge and comment fields](https://github.com/orka-agents/orka/pull/1872)<br><sub>orka-agents/orka · 17 Dec 2026</sub>
 - [docs: record the vendored Orka storage module in NOTICE](https://github.com/orka-agents/orka-storage-postgres/pull/28)<br><sub>orka-agents/orka-storage-postgres · 16 Dec 2026</sub>
-- [Use the MIT license and community files from Orka](https://github.com/orka-agents/orka-recipes/pull/4)<br><sub>orka-agents/orka-recipes · 16 Dec 2026</sub>
 - [Make native walks and test doubles follow the app's real timing](https://github.com/orka-agents/orka-bridge/pull/276)<br><sub>orka-agents/orka-bridge · 16 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
