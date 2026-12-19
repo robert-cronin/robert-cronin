@@ -13,11 +13,10 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [feat(publisher): publish a leased two-parent merge of a PR base](https://github.com/orka-agents/orka/pull/1887)<br><sub>orka-agents/orka · 18 Dec 2026</sub>
-- [Close the recipe-side gaps in the run-as-yourself shepherd](https://github.com/orka-agents/orka-recipes/pull/5)<br><sub>orka-agents/orka-recipes · 18 Dec 2026</sub>
+- [perf(monitor): reuse review work across retries and measure complete repair cycles](https://github.com/orka-agents/orka/pull/1892)<br><sub>orka-agents/orka · 19 Dec 2026</sub>
+- [feat(shepherd): validate repairs and base merges with a pinned toolbox](https://github.com/orka-agents/orka-recipes/pull/7)<br><sub>orka-agents/orka-recipes · 18 Dec 2026</sub>
 - [chore: sync release-0.16 with main](https://github.com/project-copacetic/copacetic/pull/1887)<br><sub>project-copacetic/copacetic · 17 Dec 2026</sub>
 - [docs: record the vendored Orka storage module in NOTICE](https://github.com/orka-agents/orka-storage-postgres/pull/28)<br><sub>orka-agents/orka-storage-postgres · 16 Dec 2026</sub>
-- [Make native walks and test doubles follow the app's real timing](https://github.com/orka-agents/orka-bridge/pull/276)<br><sub>orka-agents/orka-bridge · 16 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
