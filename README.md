@@ -13,10 +13,9 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [perf(monitor): reuse review work across retries and measure complete repair cycles](https://github.com/orka-agents/orka/pull/1892)<br><sub>orka-agents/orka · 19 Dec 2026</sub>
+- [fix(store): bound exclusive writes by controller epoch token age](https://github.com/orka-agents/orka/pull/1902)<br><sub>orka-agents/orka · 20 Dec 2026</sub>
+- [fix: backport Debian certificate and inventory fixes to release-0.16](https://github.com/project-copacetic/copacetic/pull/1891)<br><sub>project-copacetic/copacetic · 19 Dec 2026</sub>
 - [feat(shepherd): validate repairs and base merges with a pinned toolbox](https://github.com/orka-agents/orka-recipes/pull/7)<br><sub>orka-agents/orka-recipes · 18 Dec 2026</sub>
-- [chore: sync release-0.16 with main](https://github.com/project-copacetic/copacetic/pull/1887)<br><sub>project-copacetic/copacetic · 17 Dec 2026</sub>
-- [docs: record the vendored Orka storage module in NOTICE](https://github.com/orka-agents/orka-storage-postgres/pull/28)<br><sub>orka-agents/orka-storage-postgres · 16 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
