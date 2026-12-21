@@ -13,7 +13,7 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [fix(store): bound exclusive writes by controller epoch token age](https://github.com/orka-agents/orka/pull/1902)<br><sub>orka-agents/orka · 20 Dec 2026</sub>
+- [perf(monitor): embed only changed-file patches in follow-up reviews with incrementalContext deltaOnly](https://github.com/orka-agents/orka/pull/1826)<br><sub>orka-agents/orka · 20 Dec 2026</sub>
 - [fix: backport Debian certificate and inventory fixes to release-0.16](https://github.com/project-copacetic/copacetic/pull/1891)<br><sub>project-copacetic/copacetic · 19 Dec 2026</sub>
 - [feat(shepherd): validate repairs and base merges with a pinned toolbox](https://github.com/orka-agents/orka-recipes/pull/7)<br><sub>orka-agents/orka-recipes · 18 Dec 2026</sub>
 <!-- END_SECTION:prs -->
