@@ -13,9 +13,11 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [perf(monitor): embed only changed-file patches in follow-up reviews with incrementalContext deltaOnly](https://github.com/orka-agents/orka/pull/1826)<br><sub>orka-agents/orka · 20 Dec 2026</sub>
-- [fix: backport Debian certificate and inventory fixes to release-0.16](https://github.com/project-copacetic/copacetic/pull/1891)<br><sub>project-copacetic/copacetic · 19 Dec 2026</sub>
-- [feat(shepherd): validate repairs and base merges with a pinned toolbox](https://github.com/orka-agents/orka-recipes/pull/7)<br><sub>orka-agents/orka-recipes · 18 Dec 2026</sub>
+- [Bind opt-in chat rooms to Teammates and send only deliberate replies](https://github.com/orka-agents/orka/pull/1923)<br><sub>orka-agents/orka · 22 Dec 2026</sub>
+- [fix: refuse a page cursor from another list, and print pagination PERFCSV rows](https://github.com/orka-agents/orka-storage-postgres/pull/36)<br><sub>orka-agents/orka-storage-postgres · 22 Dec 2026</sub>
+- [Verify a pinned Teams group audience before forwarding and sending](https://github.com/orka-agents/orka-gateway-teams/pull/98)<br><sub>orka-agents/orka-gateway-teams · 22 Dec 2026</sub>
+- [Connect explicit mentions in one private Slack channel to a checked Orka gateway](https://github.com/orka-agents/orka-gateway-slack/pull/1)<br><sub>orka-agents/orka-gateway-slack · 22 Dec 2026</sub>
+- [Prebind storage and overlap startup steps in the K3s guest](https://github.com/orka-agents/orka-bridge/pull/365)<br><sub>orka-agents/orka-bridge · 22 Dec 2026</sub>
 <!-- END_SECTION:prs -->
 
 [All merged pull requests](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Arobert-cronin+sort%3Aupdated-desc)
