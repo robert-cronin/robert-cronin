@@ -13,8 +13,8 @@ I write about what I build at [robertcronin.com](https://robertcronin.com). You 
 ### Recent work
 
 <!-- START_SECTION:prs -->
-- [Bind opt-in chat rooms to Teammates and send only deliberate replies](https://github.com/orka-agents/orka/pull/1923)<br><sub>orka-agents/orka · 22 Dec 2026</sub>
-- [fix: refuse a page cursor from another list, and print pagination PERFCSV rows](https://github.com/orka-agents/orka-storage-postgres/pull/36)<br><sub>orka-agents/orka-storage-postgres · 22 Dec 2026</sub>
+- [feat(store): serve storage contract revision 22](https://github.com/orka-agents/orka-storage-postgres/pull/37)<br><sub>orka-agents/orka-storage-postgres · 22 Dec 2026</sub>
+- [Let Teammates propose reviewed wiki edits and recall confirmed room replies](https://github.com/orka-agents/orka/pull/1926)<br><sub>orka-agents/orka · 22 Dec 2026</sub>
 - [Verify a pinned Teams group audience before forwarding and sending](https://github.com/orka-agents/orka-gateway-teams/pull/98)<br><sub>orka-agents/orka-gateway-teams · 22 Dec 2026</sub>
 - [Connect explicit mentions in one private Slack channel to a checked Orka gateway](https://github.com/orka-agents/orka-gateway-slack/pull/1)<br><sub>orka-agents/orka-gateway-slack · 22 Dec 2026</sub>
 - [Prebind storage and overlap startup steps in the K3s guest](https://github.com/orka-agents/orka-bridge/pull/365)<br><sub>orka-agents/orka-bridge · 22 Dec 2026</sub>
